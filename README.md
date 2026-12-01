@@ -35,6 +35,9 @@ Traditional agricultural irrigation relies on fixed schedules or manual visual i
 
 ---
 
+## AI Used:
+ChatGPT and Gemini
+
 ### 1. Zero-Shot Prompting
 
 #### Theoretical Definition
